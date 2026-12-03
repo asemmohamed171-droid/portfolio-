@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 40" fill="none">
+  <rect x="3" y="5" width="28" height="28" stroke="#D9BA84" stroke-width="1.6"/>
+  <path d="M9 28 V17 C9 12.8 12.6 9.5 17 9.5 C21.4 9.5 25 12.8 25 17 V28" stroke="#F7F3EC" stroke-width="1.8"/>
+  <line x1="3" y1="28" x2="31" y2="28" stroke="#D9BA84" stroke-width="1.6"/>
+  <text x="48" y="25.5" font-family="'Playfair Display', 'Noto Serif', 'Liberation Serif', Georgia, serif" font-weight="600" font-size="21" letter-spacing="6" fill="#F7F3EC">SOLARA HILLS</text>
+</svg>

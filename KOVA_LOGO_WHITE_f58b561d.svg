@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 34" height="28">
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round">
+    <path d="M 4,24 A 13,13 0 0 1 30,24"/>
+    <path d="M 9.5,24 A 7.5,7.5 0 0 1 24.5,24" opacity="0.55"/>
+    <circle cx="17" cy="24" r="2.2" fill="#FFFFFF" stroke="none"/>
+  </g>
+  <text x="44" y="25" font-family="'DejaVu Sans', Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="6.5" fill="#FFFFFF">KOVA</text>
+</svg>
